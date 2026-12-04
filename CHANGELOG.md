@@ -1,3 +1,18 @@
+# [2.0.0](https://github.com/CoCreateJS/speech-synthesis/compare/v1.0.0...v2.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([9dabd9f](https://github.com/CoCreateJS/speech-synthesis/commit/9dabd9f6f29b766e8f15f08bc535c7770b521c44))
+
+
+### Bug Fixes
+
+* upgrade CoCreate dependencies to v2 ([95e4d72](https://github.com/CoCreateJS/speech-synthesis/commit/95e4d7244f169e49ecbc52f3e00dc0b08a6752e7))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 # 1.0.0 (2026-11-02)
 
 
