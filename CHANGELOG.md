@@ -1,3 +1,10 @@
+## [2.0.1](https://github.com/CoCreateJS/speech-synthesis/compare/v2.0.0...v2.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([eaa78ae](https://github.com/CoCreateJS/speech-synthesis/commit/eaa78aec1700d404c426a9736b44e5c46865a8ea))
+
 # [2.0.0](https://github.com/CoCreateJS/speech-synthesis/compare/v1.0.0...v2.0.0) (2026-12-04)
 
 
