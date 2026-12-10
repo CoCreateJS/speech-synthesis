@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/speech-synthesis",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Declarative text-to-speech for CoCreate using the browser SpeechSynthesis API.",
   "keywords": [
     "speech-synthesis",
