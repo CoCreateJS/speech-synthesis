@@ -11,7 +11,7 @@
  */
 import observer from "@cocreate/observer";
 import actions from "@cocreate/actions";
-import { queryElements } from "@cocreate/utils";
+import { queryElement } from "@cocreate/utils";
 import "./index.css";
 
 const selector = "[speech-synthesis-query], [speech-synthesis]";
@@ -86,7 +86,7 @@ function getOptions(element) {
 function getTarget(element, explicitTarget) {
 	if (explicitTarget) return explicitTarget;
 	if (element?.hasAttribute("speech-synthesis-query"))
-		return queryElements({ element, prefix: "speech-synthesis" })[0];
+		return queryElement({ element, prefix: "speech-synthesis" });
 }
 
 async function getText(element, explicitText, explicitTarget) {
