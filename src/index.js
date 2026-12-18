@@ -10,7 +10,7 @@
  * @environment client
  */
 import observer from "@cocreate/observer";
-import actions from "@cocreate/actions";
+import { actions } from "@cocreate/elements";
 import { queryElement } from "@cocreate/utils";
 import "./index.css";
 
